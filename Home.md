@@ -13,7 +13,11 @@ Bossbar styling is determined by translation keys that vanilla minecraft sends t
 # Bar Styling
 Stylized bars are utilized in status gauges, boss bars, and oxygen bar. It is responsible for showing bar decorations and value decrease reveal. See either status gauge or boss bar json to see all possible fields.
 
-* `ornament_texture` - Texture name of bar ornament inside `assets/<namespace>/textures/gui/sprites/souls_bars`.
+* `ornament_texture` - Texture name of bar ornament inside `assets/<namespace>/textures/gui/sprites/souls_bars`. Here is a preview of how it is overlayed.
+<img width="1240" height="296" alt="image" src="https://github.com/user-attachments/assets/74689e6d-3f5a-4c50-8805-e922fc3845cf" />
+* The left and right caps are 16 x 16 which is positioned relatively centered to the start/end of the bar. This means that there is a small section where you can overlap the middle section.
+* The middle section is a 48 x 16 which is anchored either left or right depending on the anchor. This region is tiled for the full width of the bar.
+* The 4th tile contains the progress notch.
 
 # Server Config
 Server owners can change performance settings or restrict players from being able to track certain stats from other players.
