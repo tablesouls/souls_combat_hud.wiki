@@ -17,7 +17,7 @@ Stylized bars are utilized in status gauges, boss bars, and oxygen bar. It is re
 <img alt="image" src="https://github.com/user-attachments/assets/74689e6d-3f5a-4c50-8805-e922fc3845cf" />
 
 * The left and right caps are 16 x 16 which is positioned relatively centered to the start/end of the bar. This means that there is a small section where you can overlap the middle section.
-* The middle section is a 48 x 16 which is anchored either left or right depending on the anchor. This region is tiled for the full width of the bar.
+* The middle section is a 48 x 16 which is positioned either left or right depending on the anchor. This region is tiled for the full width of the bar.
 * The 4th tile contains the progress notch.
 
 You may see example ornaments here: 
