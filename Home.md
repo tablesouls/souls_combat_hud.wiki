@@ -3,7 +3,7 @@ While majority of the mod's features are already configurable, you can customize
 # Status Gauge
 This is the main gauge which display the player stats. You can edit [assets/souls_combat_hud/souls_bars/party_gauge.json](https://github.com/tablesouls/souls_combat_hud/blob/master/src/main/resources/assets/souls_combat_hud/souls_bars/party_gauge.json) to change customization.
 
-# gauges/elements
+## gauges/elements
 This includes customization for styling the different bars. Do note that the order of bar elements reflects the order of the bar position aswell.
 
 # Party Gauge
