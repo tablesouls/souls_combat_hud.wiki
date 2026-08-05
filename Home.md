@@ -16,7 +16,7 @@ This is a copy of the status gauge which display party member stats. You can edi
 
 # Bossbar
 Bossbar styling is determined by translation keys that vanilla minecraft sends to clients. You can set custom styles inside `assets/<namespace>/souls_bars/entities`. See [ender_dragon.json](https://github.com/tablesouls/souls_combat_hud/blob/master/src/main/resources/assets/souls_combat_hud/souls_bars/entities/ender_dragon.json) as an example.
-* `target_names` - List of translation keys or string match of entities whom the boss bar styling should appear on.
+* `target_names` - List of translation keys or string match of entities whom the boss bar styling should appear on. This will only work if the entity is already using a vanilla bossbar.
 
 # Bar Styling
 Stylized bars are utilized in status gauges, boss bars, and oxygen bar. It is responsible for showing bar decorations and value decrease reveal. See either status gauge or boss bar json to see all possible fields.
