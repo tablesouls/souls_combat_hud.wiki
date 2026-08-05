@@ -3,7 +3,7 @@ While majority of the mod's features are already configurable, you can customize
 # Status Gauge
 This is the main gauge which display the player stats. You can edit [assets/souls_combat_hud/souls_bars/party_gauge.json](https://github.com/tablesouls/souls_combat_hud/blob/master/src/main/resources/assets/souls_combat_hud/souls_bars/party_gauge.json) to change customization.
 
-Resourcepacks are merged with the default style, so you may create a player_gauge.json with only the values you wish to change.
+Resourcepacks are merged with the default style, so you may create a `player_gauge.json` with only the values you wish to change.
 
 ## `/crest`
 This includes customization for changing crest, hunger, and armor icons.
