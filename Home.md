@@ -5,6 +5,12 @@ This is the main gauge which display the player stats. You can edit [assets/soul
 
 Resourcepacks are merged with the default style, so you may create a `player_gauge.json` with only the values you wish to change.
 
+## General properties
+* `override` - This will override customization instead of merging with the main file.
+	* This is available for most entries
+	* Use this in top level of the file to completely replace all status gauge styling
+	* Use this in `{"gauges":{"override:true}}` to change the order of status bars
+
 ## `/crest`
 This includes customization for changing crest, hunger, and armor icons.
 
