@@ -4,6 +4,7 @@ While majority of the mod's features are already configurable, you can customize
 This is the main gauge which display the player stats. You can edit [assets/souls_combat_hud/souls_bars/party_gauge.json](https://github.com/tablesouls/souls_combat_hud/blob/master/src/main/resources/assets/souls_combat_hud/souls_bars/party_gauge.json) to change customization.
 
 Resourcepacks are merged with the default style, so you may create a `player_gauge.json` with only the values you wish to change.
+Please note that an invalid style will revert back to the mod's default style, you may check the logs for errors.
 
 ## General properties
 * `override` - This will override customization instead of merging with the main file.
