@@ -1,5 +1,7 @@
 While majority of the mod's features are already configurable, you can customize them even further by using resourcepacks to edit styles of certain elements.
 
+You may use `/soulscombathud_client reload` command to update the HUD without reloading resources.
+
 # Status Gauge
 This is the main gauge which display the player stats. You can edit [assets/souls_combat_hud/souls_bars/party_gauge.json](https://github.com/tablesouls/souls_combat_hud/blob/master/src/main/resources/assets/souls_combat_hud/souls_bars/party_gauge.json) to change customization.
 
